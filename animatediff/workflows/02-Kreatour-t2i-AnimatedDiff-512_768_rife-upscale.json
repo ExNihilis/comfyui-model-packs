@@ -1,7 +1,7 @@
 {
   "id": "07285557-2f10-4dfd-b3fa-ddf3fa32feeb",
   "revision": 0,
-  "last_node_id": 40,
+  "last_node_id": 41,
   "last_link_id": 86,
   "nodes": [
     {
@@ -17,7 +17,7 @@
       ],
       "flags": {},
       "order": 0,
-      "mode": 4,
+      "mode": 0,
       "inputs": [],
       "outputs": [
         {
@@ -29,9 +29,9 @@
         }
       ],
       "properties": {
-        "Node name for S&R": "UpscaleModelLoader",
         "cnr_id": "comfy-core",
         "ver": "0.5.1",
+        "Node name for S&R": "UpscaleModelLoader",
         "ue_properties": {
           "widget_ue_connectable": {},
           "input_ue_unconnectable": {},
@@ -46,48 +46,6 @@
       }
     },
     {
-      "id": 9,
-      "type": "EmptyLatentImage",
-      "pos": [
-        588,
-        900
-      ],
-      "size": [
-        276,
-        120
-      ],
-      "flags": {},
-      "order": 1,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": [
-            19
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "EmptyLatentImage",
-        "cnr_id": "comfy-core",
-        "ver": "0.35.0"
-      },
-      "widgets_values": [
-        512,
-        768,
-        16
-      ],
-      "widgets_values_named": {
-        "width": 512,
-        "height": 768,
-        "batch_size": 16
-      },
-      "color": "#2a363b",
-      "bgcolor": "#3f5159"
-    },
-    {
       "id": 29,
       "type": "VAEDecode",
       "pos": [
@@ -100,7 +58,7 @@
       ],
       "flags": {},
       "order": 19,
-      "mode": 4,
+      "mode": 0,
       "inputs": [
         {
           "name": "samples",
@@ -123,9 +81,9 @@
         }
       ],
       "properties": {
-        "Node name for S&R": "VAEDecode",
         "cnr_id": "comfy-core",
-        "ver": "0.35.0"
+        "ver": "0.35.0",
+        "Node name for S&R": "VAEDecode"
       }
     },
     {
@@ -141,7 +99,7 @@
       ],
       "flags": {},
       "order": 20,
-      "mode": 4,
+      "mode": 0,
       "inputs": [
         {
           "name": "images",
@@ -159,9 +117,9 @@
         }
       ],
       "properties": {
-        "Node name for S&R": "FL_RIFE",
         "aux_id": "filliptm/ComfyUI_Fill-Nodes",
         "ver": "a32f9b6a5a55528731d9e6c38a2fd2ce89cb2819",
+        "Node name for S&R": "FL_RIFE",
         "cnr_id": "comfyui_fill-nodes"
       },
       "widgets_values": [
@@ -189,7 +147,7 @@
         108
       ],
       "flags": {},
-      "order": 2,
+      "order": 1,
       "mode": 0,
       "inputs": [],
       "outputs": [
@@ -217,9 +175,9 @@
         }
       ],
       "properties": {
-        "Node name for S&R": "CheckpointLoaderSimple",
         "cnr_id": "comfy-core",
-        "ver": "0.35.0"
+        "ver": "0.35.0",
+        "Node name for S&R": "CheckpointLoaderSimple"
       },
       "widgets_values": [
         "DreamShaper8_LCM.safetensors"
@@ -240,7 +198,7 @@
         312
       ],
       "flags": {},
-      "order": 3,
+      "order": 2,
       "mode": 0,
       "inputs": [
         {
@@ -266,9 +224,9 @@
         }
       ],
       "properties": {
-        "Node name for S&R": "ADE_LoopedUniformContextOptions",
         "aux_id": "Kosinkadink/ComfyUI-AnimateDiff-Evolved",
         "ver": "9257651221002dcba0a12f9cff37e1944e58fb60",
+        "Node name for S&R": "ADE_LoopedUniformContextOptions",
         "cnr_id": "comfyui-animatediff-evolved"
       },
       "widgets_values": [
@@ -439,131 +397,10 @@
         }
       ],
       "properties": {
-        "Node name for S&R": "VAEDecode",
         "cnr_id": "comfy-core",
-        "ver": "0.35.0"
+        "ver": "0.35.0",
+        "Node name for S&R": "VAEDecode"
       }
-    },
-    {
-      "id": 12,
-      "type": "VHS_VideoCombine",
-      "pos": [
-        2124,
-        -588
-      ],
-      "size": [
-        312,
-        786
-      ],
-      "flags": {},
-      "order": 15,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "images",
-          "type": "IMAGE",
-          "link": 81
-        },
-        {
-          "name": "audio",
-          "shape": 7,
-          "type": "AUDIO",
-          "link": null
-        },
-        {
-          "name": "meta_batch",
-          "shape": 7,
-          "type": "VHS_BatchManager",
-          "link": null
-        },
-        {
-          "name": "vae",
-          "shape": 7,
-          "type": "VAE",
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "name": "Filenames",
-          "type": "VHS_FILENAMES",
-          "links": null
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "VHS_VideoCombine",
-        "aux_id": "Kosinkadink/ComfyUI-VideoHelperSuite",
-        "ver": "4d907bee61e92c2e65af3bd6383a4e4d356126d1",
-        "cnr_id": "comfyui-videohelpersuite"
-      },
-      "widgets_values": {
-        "frame_rate": 16,
-        "loop_count": 0,
-        "filename_prefix": "AnimateDiff",
-        "format": "video/h264-mp4",
-        "pix_fmt": "yuv420p",
-        "crf": 19,
-        "save_metadata": false,
-        "trim_to_audio": false,
-        "pingpong": false,
-        "save_output": true,
-        "videopreview": {
-          "hidden": false,
-          "paused": false,
-          "params": {
-            "filename": "AnimateDiff_00007.mp4",
-            "subfolder": "",
-            "type": "output",
-            "format": "video/h264-mp4",
-            "frame_rate": 16,
-            "workflow": "AnimateDiff_00007.png",
-            "fullpath": "/Users/avinash.gopal/working/localcomfy/comfyui/output/AnimateDiff_00007.mp4",
-            "metadata": {
-              "kind": "video",
-              "width": 512,
-              "height": 768,
-              "duration": 1,
-              "fps": 16,
-              "frame_count": 16
-            }
-          }
-        }
-      },
-      "widgets_values_named": {
-        "frame_rate": 16,
-        "loop_count": 0,
-        "filename_prefix": "AnimateDiff",
-        "format": "video/h264-mp4",
-        "pix_fmt": "yuv420p",
-        "crf": 19,
-        "save_metadata": false,
-        "trim_to_audio": false,
-        "pingpong": false,
-        "save_output": true,
-        "videopreview": {
-          "hidden": false,
-          "paused": false,
-          "params": {
-            "filename": "AnimateDiff_00007.mp4",
-            "subfolder": "",
-            "type": "output",
-            "format": "video/h264-mp4",
-            "frame_rate": 16,
-            "workflow": "AnimateDiff_00007.png",
-            "fullpath": "/Users/avinash.gopal/working/localcomfy/comfyui/output/AnimateDiff_00007.mp4",
-            "metadata": {
-              "kind": "video",
-              "width": 512,
-              "height": 768,
-              "duration": 1,
-              "fps": 16,
-              "frame_count": 16
-            }
-          }
-        }
-      },
-      "color": "#2a363b",
-      "bgcolor": "#3f5159"
     },
     {
       "id": 13,
@@ -645,9 +482,9 @@
         }
       ],
       "properties": {
-        "Node name for S&R": "ADE_AnimateDiffLoaderGen1",
         "aux_id": "Kosinkadink/ComfyUI-AnimateDiff-Evolved",
         "ver": "9257651221002dcba0a12f9cff37e1944e58fb60",
+        "Node name for S&R": "ADE_AnimateDiffLoaderGen1",
         "cnr_id": "comfyui-animatediff-evolved"
       },
       "widgets_values": [
@@ -674,7 +511,7 @@
       ],
       "flags": {},
       "order": 18,
-      "mode": 4,
+      "mode": 0,
       "inputs": [
         {
           "name": "model",
@@ -715,9 +552,9 @@
         }
       ],
       "properties": {
-        "Node name for S&R": "KSampler",
         "cnr_id": "comfy-core",
         "ver": "0.5.1",
+        "Node name for S&R": "KSampler",
         "ue_properties": {
           "widget_ue_connectable": {},
           "input_ue_unconnectable": {},
@@ -746,50 +583,6 @@
       "bgcolor": "#355"
     },
     {
-      "id": 7,
-      "type": "CLIPTextEncode",
-      "pos": [
-        492,
-        552
-      ],
-      "size": [
-        408,
-        204
-      ],
-      "flags": {},
-      "order": 7,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "clip",
-          "type": "CLIP",
-          "link": 75
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            50,
-            86
-          ]
-        }
-      ],
-      "title": "CLIP Text Encode (Negative)",
-      "properties": {
-        "Node name for S&R": "CLIPTextEncode",
-        "cnr_id": "comfy-core",
-        "ver": "0.35.0"
-      },
-      "widgets_values": [
-        "stepped stone Aztec pyramid fracturing and oozing glowing molten lava through mossy cracks, carved limestone blocks sliding slowly into steaming jungle basin, surreal volcanic architecture, heavy sluggish flow, dramatic twilight ember glow, hyperrealistic details, cinematic composition"
-      ],
-      "widgets_values_named": {
-        "text": "stepped stone Aztec pyramid fracturing and oozing glowing molten lava through mossy cracks, carved limestone blocks sliding slowly into steaming jungle basin, surreal volcanic architecture, heavy sluggish flow, dramatic twilight ember glow, hyperrealistic details, cinematic composition"
-      }
-    },
-    {
       "id": 21,
       "type": "VAEEncode",
       "pos": [
@@ -802,7 +595,7 @@
       ],
       "flags": {},
       "order": 16,
-      "mode": 4,
+      "mode": 0,
       "inputs": [
         {
           "name": "pixels",
@@ -825,9 +618,9 @@
         }
       ],
       "properties": {
-        "Node name for S&R": "VAEEncode",
         "cnr_id": "comfy-core",
         "ver": "0.5.1",
+        "Node name for S&R": "VAEEncode",
         "ue_properties": {
           "widget_ue_connectable": {},
           "input_ue_unconnectable": {},
@@ -848,7 +641,7 @@
       ],
       "flags": {},
       "order": 14,
-      "mode": 4,
+      "mode": 0,
       "inputs": [
         {
           "name": "upscale_model",
@@ -872,9 +665,9 @@
         }
       ],
       "properties": {
-        "Node name for S&R": "FL_UpscaleModel",
         "aux_id": "filliptm/ComfyUI_Fill-Nodes",
         "ver": "487fded794915aa8c9c553413a948b5d4f993e09",
+        "Node name for S&R": "FL_UpscaleModel",
         "cnr_id": "comfyui_fill-nodes",
         "ue_properties": {
           "widget_ue_connectable": {},
@@ -909,7 +702,7 @@
         84
       ],
       "flags": {},
-      "order": 4,
+      "order": 3,
       "mode": 0,
       "inputs": [],
       "outputs": [
@@ -923,9 +716,9 @@
         }
       ],
       "properties": {
-        "Node name for S&R": "SeedNode",
         "cnr_id": "comfy-core",
-        "ver": "0.35.0"
+        "ver": "0.35.0",
+        "Node name for S&R": "SeedNode"
       },
       "widgets_values": [
         348998340982753,
@@ -933,7 +726,7 @@
       ],
       "widgets_values_named": {
         "seed": 348998340982753,
-        "control_after_generate": "fixed"
+        "fixed": "fixed"
       },
       "color": "#2a363b",
       "bgcolor": "#3f5159"
@@ -950,7 +743,7 @@
         96
       ],
       "flags": {},
-      "order": 5,
+      "order": 4,
       "mode": 0,
       "inputs": [
         {
@@ -979,9 +772,9 @@
         }
       ],
       "properties": {
-        "Node name for S&R": "ADE_MultivalDynamic",
         "aux_id": "Kosinkadink/ComfyUI-AnimateDiff-Evolved",
         "ver": "9257651221002dcba0a12f9cff37e1944e58fb60",
+        "Node name for S&R": "ADE_MultivalDynamic",
         "cnr_id": "comfyui-animatediff-evolved"
       },
       "widgets_values": [
@@ -1047,9 +840,9 @@
         }
       ],
       "properties": {
-        "Node name for S&R": "KSampler",
         "cnr_id": "comfy-core",
-        "ver": "0.35.0"
+        "ver": "0.35.0",
+        "Node name for S&R": "KSampler"
       },
       "widgets_values": [
         43,
@@ -1103,9 +896,9 @@
       ],
       "title": "CLIP Text Encode (Positive)",
       "properties": {
-        "Node name for S&R": "CLIPTextEncode",
         "cnr_id": "comfy-core",
-        "ver": "0.35.0"
+        "ver": "0.35.0",
+        "Node name for S&R": "CLIPTextEncode"
       },
       "widgets_values": [
         "masterpiece, highly detailed, ethereal lighting, sharp focus, depth of field, snake made of smoke, long menacing fangs, vibrant surreal colors, digital painting style"
@@ -1127,7 +920,7 @@
       ],
       "flags": {},
       "order": 21,
-      "mode": 4,
+      "mode": 0,
       "inputs": [
         {
           "name": "images",
@@ -1161,9 +954,9 @@
         }
       ],
       "properties": {
-        "Node name for S&R": "VHS_VideoCombine",
         "aux_id": "Kosinkadink/ComfyUI-VideoHelperSuite",
         "ver": "4d907bee61e92c2e65af3bd6383a4e4d356126d1",
+        "Node name for S&R": "VHS_VideoCombine",
         "cnr_id": "comfyui-videohelpersuite"
       },
       "widgets_values": {
@@ -1230,7 +1023,7 @@
       ],
       "flags": {},
       "order": 17,
-      "mode": 4,
+      "mode": 0,
       "inputs": [
         {
           "name": "images",
@@ -1264,9 +1057,9 @@
         }
       ],
       "properties": {
-        "Node name for S&R": "VHS_VideoCombine",
         "aux_id": "Kosinkadink/ComfyUI-VideoHelperSuite",
-        "ver": "775ae691ecbab6a6d09a2c186f95d130cf8a10d3"
+        "ver": "775ae691ecbab6a6d09a2c186f95d130cf8a10d3",
+        "Node name for S&R": "VHS_VideoCombine"
       },
       "widgets_values": {
         "frame_rate": 16,
@@ -1283,13 +1076,13 @@
           "hidden": false,
           "paused": false,
           "params": {
-            "filename": "AnimateDiff_fl_00006.mp4",
+            "filename": "AnimateDiff_fl_00001.mp4",
             "subfolder": "",
             "type": "output",
             "format": "video/h264-mp4",
             "frame_rate": 16,
-            "workflow": "AnimateDiff_fl_00006.png",
-            "fullpath": "/workspace/runpod-slim/ComfyUI/output/AnimateDiff_fl_00006.mp4"
+            "workflow": "AnimateDiff_fl_00001.png",
+            "fullpath": "/workspace/runpod-slim/ComfyUI/output/AnimateDiff_fl_00001.mp4"
           }
         }
       },
@@ -1308,15 +1101,222 @@
           "hidden": false,
           "paused": false,
           "params": {
-            "filename": "AnimateDiff_fl_00006.mp4",
+            "filename": "AnimateDiff_fl_00001.mp4",
             "subfolder": "",
             "type": "output",
             "format": "video/h264-mp4",
             "frame_rate": 16,
-            "workflow": "AnimateDiff_fl_00006.png",
-            "fullpath": "/workspace/runpod-slim/ComfyUI/output/AnimateDiff_fl_00006.mp4"
+            "workflow": "AnimateDiff_fl_00001.png",
+            "fullpath": "/workspace/runpod-slim/ComfyUI/output/AnimateDiff_fl_00001.mp4"
           }
         }
+      }
+    },
+    {
+      "id": 9,
+      "type": "EmptyLatentImage",
+      "pos": [
+        588,
+        900
+      ],
+      "size": [
+        276,
+        120
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            19
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.35.0",
+        "Node name for S&R": "EmptyLatentImage"
+      },
+      "widgets_values": [
+        512,
+        768,
+        48
+      ],
+      "widgets_values_named": {
+        "width": 512,
+        "height": 768,
+        "batch_size": 48
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 12,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        2124,
+        -588
+      ],
+      "size": [
+        312,
+        334
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 81
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": null
+        }
+      ],
+      "properties": {
+        "aux_id": "Kosinkadink/ComfyUI-VideoHelperSuite",
+        "ver": "4d907bee61e92c2e65af3bd6383a4e4d356126d1",
+        "Node name for S&R": "VHS_VideoCombine",
+        "cnr_id": "comfyui-videohelpersuite"
+      },
+      "widgets_values": {
+        "frame_rate": 16,
+        "loop_count": 0,
+        "filename_prefix": "AnimateDiff",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 19,
+        "save_metadata": false,
+        "trim_to_audio": false,
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "AnimateDiff_00002.mp4",
+            "subfolder": "",
+            "type": "output",
+            "format": "video/h264-mp4",
+            "frame_rate": 16,
+            "workflow": "AnimateDiff_00002.png",
+            "fullpath": "/workspace/runpod-slim/ComfyUI/output/AnimateDiff_00002.mp4",
+            "metadata": {
+              "kind": "video",
+              "width": 512,
+              "height": 768,
+              "duration": 1,
+              "fps": 16,
+              "frame_count": 16
+            }
+          }
+        }
+      },
+      "widgets_values_named": {
+        "frame_rate": 16,
+        "loop_count": 0,
+        "filename_prefix": "AnimateDiff",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 19,
+        "save_metadata": false,
+        "trim_to_audio": false,
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "AnimateDiff_00002.mp4",
+            "subfolder": "",
+            "type": "output",
+            "format": "video/h264-mp4",
+            "frame_rate": 16,
+            "workflow": "AnimateDiff_00002.png",
+            "fullpath": "/workspace/runpod-slim/ComfyUI/output/AnimateDiff_00002.mp4",
+            "metadata": {
+              "kind": "video",
+              "width": 512,
+              "height": 768,
+              "duration": 1,
+              "fps": 16,
+              "frame_count": 16
+            }
+          }
+        }
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 7,
+      "type": "CLIPTextEncode",
+      "pos": [
+        492,
+        552
+      ],
+      "size": [
+        408,
+        204
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 75
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            50,
+            86
+          ]
+        }
+      ],
+      "title": "CLIP Text Encode (Negative)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.35.0",
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "modern buildings, cars, blurry, cropped, low quality, noisy, jpeg artifacts"
+      ],
+      "widgets_values_named": {
+        "text": "modern buildings, cars, blurry, cropped, low quality, noisy, jpeg artifacts"
       }
     }
   ],
@@ -1579,13 +1579,13 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.31384283767210025,
+      "scale": 0.8140274938683998,
       "offset": [
-        522.0171403147319,
-        1055.5961866250304
+        348.29049447571003,
+        107.1712758400961
       ]
     },
-    "frontendVersion": "1.57.4",
+    "frontendVersion": "1.51.10",
     "linearData": {
       "inputs": [
         [
