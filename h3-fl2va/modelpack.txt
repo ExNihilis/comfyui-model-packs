@@ -1,0 +1,26 @@
+# MiniMax H3-FL2VA + Turbo + AnimateDiff LoRA model pack
+# Matches pack-download.sh pipe format: <subfolder>|<filename>|<direct_url>
+
+# Core diffusion & text encoder
+diffusion_models|minimax_h3_fl2va_pruned_int8_convrot.safetensors|https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors
+text_encoders|qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors|https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors
+
+# Video & audio VAEs (confirm exact filenames in Comfy-Org/MiniMax-H3/tree/main/vae)
+vae|minimax_h3_video_vae_int8_convrot.safetensors|https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_int8_convrot.safetensors
+vae|minimax_h3_audio_vae_fp32.safetensors|https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors
+
+# Speed LoRA (Turbo) + AnimateDiff morph LoRA
+loras|minimax_h3_turbo_v4_step600_ema.safetensors|https://huggingface.co/larryvrh/MiniMax-H3-Turbo-Lora/resolve/main/minimax_h3_turbo_v4_step600_ema.safetensors
+loras|H3_AnimateDiff_V2_768.safetensors|https://huggingface.co/kentskooking/MiniMax-H3-AnimateDiff-LoRAs/resolve/main/H3_AnimateDiff_V2_768.safetensors
+
+# Baseline Turbo workflows (T2V, I2V, First/Last Frame)
+workflows|minimax_h3_t2v_turbo.json|https://raw.githubusercontent.com/Larryvrh/ComfyUI-MiniMax-H3-Turbo/main/example_workflows/minimax_h3_t2v_turbo.json
+workflows|video_minimax_h3_i2v.json|https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_i2v.json
+
+#  AnimateDiff-LoRA workflows
+workflows|example_workflow_h3_animatediff_lora.json|https://huggingface.co/kentskooking/MiniMax-H3-AnimateDiff-LoRAs/resolve/main/example_workflow_h3_animatediff_lora.json
+workflows|H3_Multi_Image_Flow.json|https://huggingface.co/kentskooking/MiniMax-H3-AnimateDiff-LoRAs/resolve/main/H3_Multi_Image_Flow.json
+
+# Custom nodes
+nodes|-|https://github.com/Kentskooking/ComfyUI-MiniMaxH3-Experiment.git
+nodes|-|https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite.git
