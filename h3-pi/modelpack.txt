@@ -1,0 +1,20 @@
+# MiniMax pi-H3 (ComfyUI-piFlow) model pack
+# Matches pack-download.sh pipe format: <subfolder>|<filename>|<direct_url>
+
+# Core diffusion model & text encoder
+diffusion_models|minimax_h3_fl2va_pruned_int8_convrot.safetensors|https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors
+text_encoders|qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors|https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors
+
+# Video & audio VAEs
+vae|minimax_h3_video_vae_int8_convrot.safetensors|https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_int8_convrot.safetensors
+vae|minimax_h3_audio_vae_fp32.safetensors|https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors
+
+# pi-H3 DWD Adapters (2-step & 4-step)
+loras|pi_h3_1_5_2step_dwd_adapter_int8_convrot.safetensors|https://huggingface.co/Lakonik/pi-H3/resolve/main/pi_h3_1_5_2step_dwd_adapter_int8_convrot.safetensors
+loras|pi_h3_1_5_4step_dwd_adapter_int8_convrot.safetensors|https://huggingface.co/Lakonik/pi-H3/resolve/main/pi_h3_1_5_4step_dwd_adapter_int8_convrot.safetensors
+
+# Official Workflow (default DWD + built-in Spark-Attn)
+workflows|pi-H3-1_5-DWD.json|https://raw.githubusercontent.com/Lakonik/ComfyUI-piFlow/main/workflows/pi-H3-1_5-DWD.json
+
+# Custom nodes
+nodes|-|https://github.com/Lakonik/ComfyUI-piFlow.git
