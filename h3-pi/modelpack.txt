@@ -1,6 +1,9 @@
 # MiniMax pi-H3 (ComfyUI-piFlow) model pack
 # Matches pack-download.sh pipe format: <subfolder>|<filename>|<direct_url>
 
+#Update comfyui 
+update_comfyui=1
+
 # Core diffusion model & text encoder
 diffusion_models|minimax_h3_fl2va_pruned_int8_convrot.safetensors|https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors
 text_encoders|qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors|https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors
